@@ -58,6 +58,7 @@
 		503F792B023722665D464377 /* JournalMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675EBE362C8837200851AF57 /* JournalMode.swift */; };
 		506DDD3AF764A784395718D3 /* DispatchQueue+Optional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703BA63D9D279F98AD481F84 /* DispatchQueue+Optional.swift */; };
 		507C35E637841F0A9C915769 /* CacheReference.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFA24C4129F7D2B16E3F21D5 /* CacheReference.swift */; };
+		55BF6CCB96E1E507AFBA493F /* RequestChain+Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 606945E76CB9CAC7DBF3BA61 /* RequestChain+Error.swift */; };
 		55ED7147E7466F13F9DCDB07 /* Record.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D84DD408B357280396E5E36 /* Record.swift */; };
 		5621FCDAE039D167CA8F7CE4 /* PossiblyDeferred.swift in Sources */ = {isa = PBXBuildFile; fileRef = A65EDA15A9A4E8C4920F7796 /* PossiblyDeferred.swift */; };
 		562E0B48108592E1F30C54DF /* ApolloStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16085F5DCCC7121D1C69AA75 /* ApolloStore.swift */; };
@@ -285,6 +286,7 @@
 		58A8515077D6BA85E4D45B59 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		5A4E3AF4F596CAF21ADABD35 /* HTTPInterceptor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPInterceptor.swift; sourceTree = "<group>"; };
 		5EB28934002A9DC3ED08F7FE /* TestMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestMock.swift; sourceTree = "<group>"; };
+		606945E76CB9CAC7DBF3BA61 /* RequestChain+Error.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RequestChain+Error.swift"; sourceTree = "<group>"; };
 		63D4478DF68043294B275934 /* ResponseParsingInterceptor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseParsingInterceptor.swift; sourceTree = "<group>"; };
 		6637AB0C0E60EFD069374179 /* JSONConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONConverter.swift; sourceTree = "<group>"; };
 		675EBE362C8837200851AF57 /* JournalMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalMode.swift; sourceTree = "<group>"; };
@@ -582,6 +584,7 @@
 				833CFA5F52FEF2FDD96AFFA0 /* Interceptors */,
 				D6D75B4CD1675463D9558ADF /* GraphQLRequest.swift */,
 				C0B855FB835EA342D5A700E3 /* RequestChain.swift */,
+				606945E76CB9CAC7DBF3BA61 /* RequestChain+Error.swift */,
 				A983452A06341221A15E5D0C /* RequestChainNetworkTransport.swift */,
 				413049BC9C072F1B252589B3 /* UploadRequest.swift */,
 			);
@@ -1103,6 +1106,7 @@
 				F3A175D994BD3D755E02F6C8 /* MaxRetryInterceptor.swift in Sources */,
 				49B7D74B1AAB458D690A5BA7 /* ResponseCodeInterceptor.swift in Sources */,
 				DF8C0BB113591BE7BD115C3D /* ResponseParsingInterceptor.swift in Sources */,
+				55BF6CCB96E1E507AFBA493F /* RequestChain+Error.swift in Sources */,
 				39EE00E0F70793B652981D0C /* RequestChain.swift in Sources */,
 				2D86F4736099B9AD688E7BF5 /* RequestChainNetworkTransport.swift in Sources */,
 				EE2D28EED244D37E0B0C34A4 /* UploadRequest.swift in Sources */,
