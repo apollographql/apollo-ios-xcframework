@@ -96,6 +96,7 @@
 		915A15DAEB268D06CEF1D6F9 /* ApolloURLSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F002109D219A1EC8028457 /* ApolloURLSession.swift */; };
 		92672B3353C8563E1885D254 /* SubscriptionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22C5E2EB705822CC38ABA32B /* SubscriptionState.swift */; };
 		92AF36C9B94DE03ED1C51230 /* Cancellable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE963D5F6C22B0818E358A76 /* Cancellable.swift */; };
+		92ED7A3664A7B54DA2038CD0 /* AnyFieldValue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 183BAA2ADC975E3F1E752357 /* AnyFieldValue.swift */; };
 		96F885B4E4B97F54AADD007D /* JSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7F466849FEE788F19A38E65 /* JSON.swift */; };
 		96FAD3D75189361D204BDA1B /* DataDictMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF66674749E280D668F58BD3 /* DataDictMapper.swift */; };
 		9C83A1C2BE8D49961D63A8EA /* ApolloSQLiteDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = F30F5A7C52E8156FD822566F /* ApolloSQLiteDatabase.swift */; };
@@ -248,6 +249,7 @@
 		12BE9F5EF658DFAB3CB086FB /* NormalizedCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NormalizedCache.swift; sourceTree = "<group>"; };
 		1528B2C8843FA8173E2CA053 /* GraphQLFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GraphQLFile.swift; sourceTree = "<group>"; };
 		16085F5DCCC7121D1C69AA75 /* ApolloStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApolloStore.swift; sourceTree = "<group>"; };
+		183BAA2ADC975E3F1E752357 /* AnyFieldValue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnyFieldValue.swift; sourceTree = "<group>"; };
 		1B05A96A6DED60B24F1C4F88 /* FieldPolicyDirectiveEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FieldPolicyDirectiveEvaluator.swift; sourceTree = "<group>"; };
 		1D9BA4548F7E66A7DF2B1221 /* IncrementalResponseExecutionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IncrementalResponseExecutionHandler.swift; sourceTree = "<group>"; };
 		1E76AE0323CFB0F276E3C46C /* CacheDataExecutionSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CacheDataExecutionSource.swift; sourceTree = "<group>"; };
@@ -594,6 +596,7 @@
 		82D634F4583A1AE3C462ECB3 /* ApolloTestSupport */ = {
 			isa = PBXGroup;
 			children = (
+				183BAA2ADC975E3F1E752357 /* AnyFieldValue.swift */,
 				E4167A1E738F04946AB4E0D2 /* Field.swift */,
 				763C7B8D209EA8541266386B /* ScalarType+DefaultMockValue.swift */,
 				5EB28934002A9DC3ED08F7FE /* TestMock.swift */,
@@ -1137,6 +1140,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				92ED7A3664A7B54DA2038CD0 /* AnyFieldValue.swift in Sources */,
 				EFC942E1E6CC1DF6192AE2E4 /* Field.swift in Sources */,
 				FD00E6F15D54A510388B8E98 /* ScalarType+DefaultMockValue.swift in Sources */,
 				1D0170DD2F2480EB8A83C7B0 /* TestMock.swift in Sources */,
